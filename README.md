@@ -1,4 +1,1 @@
-Product Lead with 20+ years of experience delivering digital products across complex environments.
-Grounded in philosophical aesthetics, I combine product strategy, UX, and technical expertise to
-turn business needs into cohesive digital experiences. My background in digital media, development,
-and delivery enables informed end-to-end decisions with an uncompromised focus on quality and design.
+Product engineer and product owner with 20+ years across product, design and development. I take products from the problem to production. I work directly with the people who use them, write the user stories, manage the backlog and propose what is worth building, and then I build it, in Python and Django, with React and TypeScript where the interface needs it.
